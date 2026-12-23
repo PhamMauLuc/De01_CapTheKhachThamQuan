@@ -41,5 +41,5 @@ catch (RpcException ex)
     else if (ex.StatusCode == StatusCode.InvalidArgument)
         Console.WriteLine($"Dữ liệu không hợp lệ: {ex.Status.Detail}");
     else
-        Console.WriteLine($"Lỗi gRPC ({ex.StatusCode}): {ex.Status.Details.Status=}");
+        Console.WriteLine($"Lỗi gRPC ({ex.StatusCode}): {ex.Status.Detail}");
 }

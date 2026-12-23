@@ -41,4 +41,44 @@ public sealed class VisitorPassGrpcService : VisitorPassService.VisitorPassServi
             throw new RpcException(new Status(StatusCode.InvalidArgument,
                 "Sá»‘ ngÆ°á»i pháº£i lá»›n hÆ¡n hoáº·c báº±ng 1."));
 
-        // CÃ¢u 5: táº¡o má»™t mÃ£ phiáº¿u duy nháº¥t, dÃ¹ng chung cho JSON vÃ  pháº£n x†îM¤¸(€€€€€€€Ù…ÈÑ¥­•Ñ%€ô€‰Y@µíÕ¥¹9•İÕ¥ ¤é9ôˆ¹Q½UÁÁ•É%¹Ù…É¥…¹Ğ ¤ì(€€€€€€€Ù…ÈÑ¥­•Ğ€ô¹•ÜY¥Í¥Ñ½ÉA…ÍÍQ¥­•Ğ (€€€€€€€€€€€Ñ¥­•Ñ%°É•ÅÕ•ÍĞ¹É½ÕÁ9…µ”°É•ÅÕ•ÍĞ¹A•½Á±•½Õ¹Ğ¤ì(€€€€€€€Ù…È©Í½¸€ô)Í½¹M•É¥…±¥é•È¹M•É¥…±¥é”¡Ñ¥­•Ğ¤ì(€€€€€€€Ù…È‰½‘ä€ô¹½‘¥¹œ¹UQà¹•Ñ	åÑ•Ì¡©Í½¸¤ì((€€€€€€€€¼¼‰Ô€ØèŸ†îµ¤ÅÕ„‘•™…Õ±Ğ•á¡…¹”°É½ÕÑ¥¹œ­•ä£µ¹ ³€Ó©¸ÅÕ•Õ”¸(€€€€€€€Ù…È™…Ñ½Éä€ô¹•Ü½¹¹•Ñ¥½¹…Ñ½Éäì!½ÍÑ9…µ”€ô€‰±½…±¡½ÍĞˆôì(€€€€€€€…İ…¥ĞÕÍ¥¹œÙ…È½¹¹•Ñ¥½¸€ô…İ…¥Ğ™…Ñ½Éä¹É•…Ñ•½¹¹•Ñ¥½¹Íå¹Œ ¤ì(€€€€€€€…İ…¥ĞÕÍ¥¹œÙ…È¡…¹¹•°€ô…İ…¥Ğ½¹¹•Ñ¥½¸¹É•…Ñ•¡…¹¹•±Íå¹Œ ¤ì((€€€€€€€…İ…¥Ğ¡…¹¹•°¹EÕ•Õ••±…É•Íå¹Œ (€€€€€€€€€€€ÅÕ•Õ”èEÕ•Õ•9…µ”°(€€€€€€€€€€€‘ÕÉ…‰±”èÑÉÕ”°(€€€€€€€€€€€•á±ÕÍ¥Ù”è™…±Í”°(€€€€€€€€€€€…ÕÑ½•±•Ñ”è™…±Í”°(€€€€€€€€€€€…ÉÕµ•¹ÑÌè¹Õ±°¤ì((€€€€€€€Ù…ÈÁÉ½Á•ÉÑ¥•Ì€ô¹•Ü	…Í¥AÉ½Á•ÉÑ¥•Ì(€€€€€€€ì(€€€€€€€€€€€A•ÉÍ¥ÍÑ•¹Ğ€ôÑÉÕ”°(€€€€€€€€€€€½¹Ñ•¹ÑQåÁ”€ô€‰…ÁÁ±¥…Ñ¥½¸½©Í½¸ˆ(€€€€€€€ôì((€€€€€€€…İ…¥Ğ¡…¹¹•°¹	…Í¥AÕ‰±¥Í¡Íå¹Œ (€€€€€€€€€€€•á¡…¹”è€ˆˆ°(€€€€€€€€€€€É½ÕÑ¥¹-•äèEÕ•Õ•9…µ”°(€€€€€€€€€€€µ…¹‘…Ñ½ÉäèÑÉÕ”°(€€€€€€€€€€€‰…Í¥AÉ½Á•ÉÑ¥•ÌèÁÉ½Á•ÉÑ¥•Ì°(€€€€€€€€€€€‰½‘äè‰½‘ä¤ì((€€€€€€€€¼¼£†î$Á£†ê¸£†îM¤Ñ£¹ Ñ¹œÍ…Ô­¡¤Ñ¡…¼Ó…ŒÁÕ‰±¥Í ¡¿¸Ó†ê•Ğ¸(€€€€€€€É•ÑÕÉ¸¹•Ü%ÍÍÕ•Y¥Í¥Ñ½ÉA…ÍÍ•ÍI•Á±äìQ¥­•Ñ%€ôÑ¥­•Ñ%ôì(€€€ô)ô()ÁÕ‰±¥ŒÍ•…±•É•½ÉY¥Í¥Ñ½ÉA…ÍÍQ¥­•Ğ (€€€ÍÑÉ¥¹œQ¥­•Ñ%°(€€€ÍÑÉ¥¹œÉ½ÕÁ9…µ”°(€€€¥¹ĞA•½Á±•½Õ¹Ğ¤ì
+        // CÃ¢u 5: táº¡o má»™t mÃ£ phiáº¿u duy nháº¥t, dÃ¹ng chung cho JSON vÃ  pháº£n há»“i.
+        var ticketId = $"VP-{Guid.NewGuid():N}".ToUpperInvariant();
+        var ticket = new VisitorPassTicket(
+            ticketId, request.GroupName, request.PeopleCount);
+        var json = JsonSerializer.Serialize(ticket);
+        var body = Encoding.UTF8.GetBytes(json);
+
+        // CÃ¢u 6: gá»­i qua default exchange, routing key chÃ­nh lÃ  tÃªn queue.
+        var factory = new ConnectionFactory { HostName = "localhost" };
+        await using var connection = await factory.CreateConnectionAsync();
+        await using var channel = await connection.CreateChannelAsync();
+
+        await channel.QueueDeclareAsync(
+            queue: QueueName,
+            durable: true,
+            exclusive: false,
+            autoDelete: false,
+            arguments: null);
+
+        var properties = new BasicProperties
+        {
+            Persistent = true,
+            ContentType = "application/json"
+        };
+
+        await channel.BasicPublishAsync(
+            exchange: "",
+            routingKey: QueueName,
+            mandatory: true,
+            basicProperties: properties,
+            body: body);
+
+        // Chá»‰ pháº£n há»“i thÃ nh cÃ´ng sau khi thao tÃ¡c publish hoÃ n táº¥t.
+        return new IssueVisitorPassesReply { TicketId = ticketId };
+    }
+}
+
+public sealed record VisitorPassTicket(
+    string TicketId,
+    string GroupName,
+    int PeopleCount);

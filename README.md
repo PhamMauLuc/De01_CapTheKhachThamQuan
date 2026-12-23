@@ -41,5 +41,5 @@ Client chạy từ một cửa sổ PowerShell khác:
 dotnet run --project .\Client\Client.csproj -- "Doan tham quan A" 25
 ```
 
-Server dùng gRPC HTTP/2 tại `http://localhost:5001`; Worker nhận thông điệp từ queue `visitor.passes.
-\nXem `README_HUONG_DAN.md` để biết bàn hướng dẫn chi tiết và cach chạy tình..
+Server dùng gRPC HTTP/2 tại `http://localhost:5001`; Worker nhận thông điệp từ queue `visitor.passes`.
+Xem `README_HUONG_DAN.md` để biết hướng dẫn chi tiết và cách kiểm tra dữ liệu không hợp lệ.
