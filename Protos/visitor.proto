@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option csharp_namespace = "VisitorPasses";
+
+package visitorpasses;
+
+service VisitorPassService {
+  rpc IssueVisitorPasses (IssueVisitorPassesRequest) returns (IssueVisitorPassesReply);
+}
+
+message IssueVisitorPassesRequest {
+  string group_name = 1;
+  int32 people_count = 2;
+}
+
+message IssueVisitorPassesReply {
+  string ticket_id = 1;
+}
